@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-i^9qz982a^$6_5if+(x&mm$1=kds1vbr51q9jhokz3_z4vttg*
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ["127.0.0.1","192.168.1.110"]
+ALLOWED_HOSTS = ["*"]
 
 
 # Application definition
@@ -75,28 +75,28 @@ WSGI_APPLICATION = 'shedproj.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/4.1/ref/settings/#databases
 
-#DATABASES = {
-#    'default': {
-#        'ENGINE': 'django.db.backends.sqlite3',
-#        'NAME': BASE_DIR / 'db.sqlite3',
-#    }
-#}
-#
-db_user=environ.get("DB_USER")
-db_pwd=environ.get("DB_PWD")
 DATABASES = {
     'default': {
-        'ENGINE': 'mssql',
-        'NAME': 'shedproj',
-        'USER': db_user,
-        'PASSWORD': db_pwd ,
-        'HOST': '192.168.1.103',
-        'PORT': '1433',
-        'OPTIONS': {
-            'driver': 'ODBC Driver 17 for SQL Server',
-        },
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': 'db_mount/db.sqlite3',
     }
 }
+#
+#db_user=environ.get("DB_USER")
+#db_pwd=environ.get("DB_PWD")
+#DATABASES = {
+#    'default': {
+#        'ENGINE': 'mssql',
+#        'NAME': 'shedproj',
+#        'USER': db_user,
+#        'PASSWORD': db_pwd ,
+#        'HOST': '192.168.1.103',
+#        'PORT': '1433',
+#        'OPTIONS': {
+#            'driver': 'ODBC Driver 17 for SQL Server',
+#        },
+#    }
+#}
 # Password validation
 # https://docs.djangoproject.com/en/4.1/ref/settings/#auth-password-validators
 
@@ -131,7 +131,8 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/4.1/howto/static-files/
 
-STATIC_URL ='http://192.168.1.110:32027/static/'
+STATIC_URL ='http://192.168.0.137/static/'
+#STATIC_URL ='http://127.0.0.1/static/'
 
 #STATIC_ROOT = BASE_DIR / 'static'
 
