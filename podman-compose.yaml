@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+
+  static-resources:
+    image: anarabbasov/staticserver:1.3.2
+    container_name: static-resources
+    ports:
+      - "80:80"        # from Service: port 80 → targetPort 80
+    
+  shedproj:
+    image: anarabbasov/shedproj:1.7.5
+    container_name: shedproj
+    ports:
+      - "8080:8000"    # Service: port 8080 → targetPort 8000
+    environment:
+      DB_USER: sa
+      DB_PWD: anar

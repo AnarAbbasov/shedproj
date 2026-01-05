@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-i^9qz982a^$6_5if+(x&mm$1=kds1vbr51q9jhokz3_z4vttg*
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ["127.0.0.1","192.168.1.110"]
+ALLOWED_HOSTS = ["127.0.0.1","192.168.1.110","192.168.1.18"]
 
 
 # Application definition
@@ -90,7 +90,7 @@ DATABASES = {
         'NAME': 'shedproj',
         'USER': db_user,
         'PASSWORD': db_pwd ,
-        'HOST': '192.168.1.103',
+        'HOST': '192.168.1.13',
         'PORT': '1433',
         'OPTIONS': {
             'driver': 'ODBC Driver 17 for SQL Server',
@@ -131,7 +131,7 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/4.1/howto/static-files/
 
-STATIC_URL ='http://192.168.1.110:32027/static/'
+STATIC_URL ='http://192.168.1.18/static/'
 
 #STATIC_ROOT = BASE_DIR / 'static'
 
